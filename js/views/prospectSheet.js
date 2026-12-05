@@ -65,6 +65,7 @@ export function openProspectSheet(id) {
         <div class="list form">
           <label class="field"><span>Prochaine action</span><input data-f="nextAction" placeholder="Ex. : envoyer une proposition" value="${esc(p.nextAction)}"></label>
           <label class="field"><span>Date de relance</span><input data-f="nextDate" type="date" value="${esc(p.nextDate)}"></label>
+          <label class="field"><span>Priorité</span><select data-f="score">${[[5, '5 · très prioritaire'], [4, '4'], [3, '3'], [2, '2'], [1, '1 · faible'], [0, 'Non notée']].map(([v, l]) => `<option value="${v}" ${(+p.score || 0) === v ? 'selected' : ''}>${l}</option>`).join('')}</select></label>
         </div>
         <div class="chips quick">
           ${RELANCES.map(r => `<button type="button" class="chip sm" data-plus="${r.days}">${esc(r.label.replace('Dans ', '+ '))}</button>`).join('')}
@@ -118,7 +119,7 @@ export function openProspectSheet(id) {
   body.addEventListener('input', e => {
     const f = e.target.dataset?.f;
     if (!f) return;
-    p[f] = e.target.value;
+    p[f] = f === 'score' ? (+e.target.value || 0) : e.target.value;
     if (f === 'title' || f === 'org') sheet.setTitle(p.org || p.title || 'Piste');
     if (f === 'nextDate') {
       const hint = body.querySelector('[data-next-hint]');

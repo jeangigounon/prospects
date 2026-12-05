@@ -2,7 +2,7 @@
 // Fichiers du site : réseau d'abord (mises à jour immédiates), cache en secours.
 // Bibliothèques externes (versions figées) : cache d'abord.
 
-const VERSION = 'psp-v1';
+const VERSION = 'psp-v2';
 const SHELL = [
   './',
   'index.html',

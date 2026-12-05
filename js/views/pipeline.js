@@ -14,6 +14,29 @@ let typeFilter = '';
 let current = 'piste';
 let showClosed = false;
 
+// Ordre des cartes dans chaque colonne : simple préférence d'affichage, gardée sur l'appareil. Les pistes ne sont pas modifiées.
+const SORT_KEY = 'psp.pipelineSort';
+const far = d => d || '9999-99-99';
+const byScore = (a, b) => (b.score || 0) - (a.score || 0);
+const byNext = (a, b) => far(a.nextDate).localeCompare(far(b.nextDate));
+const byDeadline = (a, b) => {
+  const t = todayISO();
+  const k = p => (p.deadline && p.deadline >= t ? p.deadline : '9999-99-99');
+  return k(a).localeCompare(k(b));
+};
+const byRecent = (a, b) => (b.createdAt || 0) - (a.createdAt || 0);
+const SORTS = [
+  { id: 'priorite', label: 'Tri : priorité', cmp: (a, b) => byScore(a, b) || byDeadline(a, b) || byNext(a, b) || byRecent(a, b) },
+  { id: 'echeance', label: 'Tri : échéance', cmp: (a, b) => byDeadline(a, b) || byScore(a, b) || byNext(a, b) },
+  { id: 'relance', label: 'Tri : date de relance', cmp: (a, b) => byNext(a, b) || byScore(a, b) || byRecent(a, b) },
+  { id: 'recent', label: 'Tri : ajout récent', cmp: byRecent },
+];
+function readSort() {
+  try { const v = localStorage.getItem(SORT_KEY); if (SORTS.some(s => s.id === v)) return v; } catch { /* stockage indisponible */ }
+  return 'priorite';
+}
+let sortBy = readSort();
+
 const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 
 function card(p) {
@@ -32,7 +55,8 @@ function board(page) {
   const q = norm(query);
   const items = pipelineItems().filter(p => (!typeFilter || p.type === typeFilter) && (!q || norm(`${p.title} ${p.org} ${p.contactName} ${p.place} ${p.summary}`).includes(q)));
   const cols = STATUTS.filter(s => showClosed || s.id !== 'sans-suite');
-  const sort = list => list.sort((a, b) => (a.nextDate || '9999').localeCompare(b.nextDate || '9999') || b.updatedAt - a.updatedAt);
+  const cmp = (SORTS.find(s => s.id === sortBy) || SORTS[0]).cmp;
+  const sort = list => list.sort(cmp);
   const closed = pipelineItems().filter(p => p.status === 'sans-suite').length;
 
   page.querySelector('[data-board]').innerHTML = `
@@ -69,6 +93,9 @@ export function render(page, params) {
           <option value="">Tous les types</option>
           ${TYPES.map(t => `<option value="${esc(t.id)}" ${typeFilter === t.id ? 'selected' : ''}>${esc(t.id)}</option>`).join('')}
         </select>
+        <select class="inline-select" data-sort aria-label="Ordre des cartes">
+          ${SORTS.map(s => `<option value="${s.id}" ${sortBy === s.id ? 'selected' : ''}>${esc(s.label)}</option>`).join('')}
+        </select>
       </div>
       <div data-board></div>` : `
       <div class="empty">
@@ -85,6 +112,11 @@ export function render(page, params) {
   };
   page.onchange = e => {
     if (e.target.matches('[data-type]')) { typeFilter = e.target.value; board(page); }
+    if (e.target.matches('[data-sort]')) {
+      sortBy = e.target.value;
+      try { localStorage.setItem(SORT_KEY, sortBy); } catch { /* stockage indisponible */ }
+      board(page);
+    }
   };
   page.onclick = e => {
     const act = e.target.closest('[data-act]')?.dataset.act;
