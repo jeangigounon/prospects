@@ -1,0 +1,37 @@
+# Relève chaque matin les marchés publics européens (TED) et met à jour data/ted.json.
+# L'application lit ce fichier : l'API de TED ne peut pas être appelée directement depuis un navigateur.
+name: Veille des marchés publics
+
+on:
+  schedule:
+    - cron: "40 4 * * *"   # tous les jours à 4h40 UTC (5h40 ou 6h40 à Bruxelles)
+  workflow_dispatch:        # lancement à la main depuis l'onglet Actions
+
+permissions:
+  contents: write
+
+concurrency:
+  group: veille
+  cancel-in-progress: false
+
+jobs:
+  ted:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Relever les avis TED
+        run: bash veille/ted.sh
+      - name: Enregistrer le fichier s'il a changé
+        run: |
+          # generatedAt change à chaque passage : on ne compare que la liste des avis.
+          if git show HEAD:data/ted.json 2>/dev/null | jq -e --slurpfile new data/ted.json '.notices == $new[0].notices' >/dev/null; then
+            echo "Aucun nouvel avis."
+            git checkout -- data/ted.json
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ted.json
+          git commit -m "Veille : avis TED du $(date -u +%Y-%m-%d)"
+          git push
