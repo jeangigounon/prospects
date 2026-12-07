@@ -1,7 +1,112 @@
 {
-  "generatedAt": "2026-12-05T09:08:12Z",
+  "generatedAt": "2026-12-07T16:09:12Z",
   "jours": 14,
   "notices": [
+    {
+      "numero": "849935-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services de publicité – Conseil stratégique média, achats média, réalisation de plans média et achat d’espaces publicitaires",
+      "acheteur": "CNSA",
+      "pays": "FRA",
+      "publie_le": "2026-12-07",
+      "echeance": "2027-01-06",
+      "cpv": [
+        "79341000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/849935-2026"
+    },
+    {
+      "numero": "849600-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services de réparation et d'entretien – INSTALLATION, LOCATION, ENTRETIEN ET MAINTENANCE D’ABRIS-VOYAGEURS COMPRENANT L’AFFICHAGE INSTITUTIONNEL ET LA COMMERCIALISATION PUBLICITAIRE",
+      "acheteur": "Département de l'Oise",
+      "pays": "FRA",
+      "publie_le": "2026-12-07",
+      "echeance": "2027-01-05",
+      "cpv": [
+        "44212321",
+        "45233293",
+        "50000000",
+        "79341200"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/849600-2026"
+    },
+    {
+      "numero": "849111-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services d'organisation d'événements – Organisation de l'Évènement Vignobles en Seine",
+      "acheteur": "CNIV (Comité National des Interprofessions des vins )",
+      "pays": "FRA",
+      "publie_le": "2026-12-07",
+      "echeance": "2027-01-05",
+      "cpv": [
+        "79341000",
+        "79952000",
+        "79952100",
+        "79956000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/849111-2026"
+    },
+    {
+      "numero": "848993-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services de réalisation d'enquêtes – Enquetes SLS, OPS et conventionnement",
+      "acheteur": "Régie Immobilière de la Ville de Paris",
+      "pays": "FRA",
+      "publie_le": "2026-12-07",
+      "echeance": "",
+      "cpv": [
+        "79311200"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/848993-2026"
+    },
+    {
+      "numero": "848813-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Études de faisabilité, service de conseil, analyse – Etudes hydrogéologiques de recherche d'eau sur le territoire du département de l'Hérault",
+      "acheteur": "HERAULT INGENIERIE",
+      "pays": "FRA",
+      "publie_le": "2026-12-07",
+      "echeance": "2027-01-13",
+      "cpv": [
+        "71241000",
+        "71300000",
+        "71335000",
+        "79311000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/848813-2026"
+    },
+    {
+      "numero": "848565-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services de prestations – Prestations de conseil, de conception et de production en communication numérique",
+      "acheteur": "Conseil départemental Loire Atlantique",
+      "pays": "FRA",
+      "publie_le": "2026-12-07",
+      "echeance": "2027-01-08",
+      "cpv": [
+        "72316000",
+        "75310000",
+        "79416200",
+        "79822500",
+        "92110000",
+        "92312211"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/848565-2026"
+    },
+    {
+      "numero": "847056-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services de publicité et de marketing – Médoc Wines TRAINING ACTIVITIES",
+      "acheteur": "CIVB",
+      "pays": "FRA",
+      "publie_le": "2026-12-07",
+      "echeance": "2027-01-29",
+      "cpv": [
+        "79340000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/847056-2026"
+    },
     {
       "numero": "846300-2026",
       "nature": "Avis de marché",
@@ -271,19 +376,6 @@
       "lien": "https://ted.europa.eu/fr/notice/-/detail/834196-2026"
     },
     {
-      "numero": "833652-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services de conseil en gestion générale – AMO Accompagnement aux procédures de fin du contrat de délégation de service public de l'eau potable et à la mise en œuvre opérationnelle du marché de prestation de service et de la régie dédiée",
-      "acheteur": "Les Eaux de Mayotte (976)",
-      "pays": "FRA",
-      "publie_le": "2026-12-01",
-      "echeance": "2026-12-04",
-      "cpv": [
-        "79411000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/833652-2026"
-    },
-    {
       "numero": "833216-2026",
       "nature": "Avis de marché",
       "titre": "France – Services de réalisation d'enquêtes – Réalisation d'enquêtes origines-destinations et de prestations complémentaires d'observation sur le réseau Tisséo",
@@ -322,19 +414,6 @@
         "79311000"
       ],
       "lien": "https://ted.europa.eu/fr/notice/-/detail/832842-2026"
-    },
-    {
-      "numero": "832249-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services d'études – Accord-cadre relatif à des prestations intellectuelles portant sur des missions liées à l'écologie, la biodiversité et l'environnement",
-      "acheteur": "EPAFRANCE, EPAMARNE, SPLA-IN M2CA, SPLA-IN MARNE EST AMENAGEMENT, SPLA-IN Noisy Est",
-      "pays": "FRA",
-      "publie_le": "2026-12-01",
-      "echeance": "2026-12-04",
-      "cpv": [
-        "79311000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/832249-2026"
     },
     {
       "numero": "831252-2026",
