@@ -78,7 +78,7 @@ export function render(page) {
         <li>Ouvrez <a href="https://entra.microsoft.com/#view/Microsoft_AAD_RegisteredApps/ApplicationsListBlade" target="_blank" rel="noopener">entra.microsoft.com → Inscriptions d'applications</a>. Vous pouvez reprendre l'application déjà créée pour les notes de frais, ou cliquer sur <em>Nouvelle inscription</em> (nom : « Prospects », comptes de cet annuaire uniquement).</li>
         <li>Dans <em>Authentification</em>, ajoutez une URI de redirection de type <em>Application monopage (SPA)</em> :<br><code class="code" data-copy>${esc(redirectUri())}</code></li>
         <li>Dans <em>Autorisations de l'API</em>, ajoutez <em>Microsoft Graph › Autorisations déléguées › Mail.Read</em>.</li>
-        <li>Copiez l'<em>ID d'application (client)</em> ci-dessus, indiquez votre domaine et votre adresse, puis « Se connecter ».</li>
+        <li>Copiez l'<em>ID d'application (client)</em> ci-dessus, indiquez votre domaine et votre adresse, puis « Se connecter ». Avec un compte personnel (outlook.com, hotmail, live), laissez « Organisation » vide : l'adresse suffit.</li>
         <li>Microsoft redemande une connexion après 24 heures sans utilisation : la veille vous le signale, un clic suffit.</li>
       </ol>
     </details>

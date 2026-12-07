@@ -8,7 +8,14 @@ const PKCE_KEY = 'psp.pkce';
 const GRAPH = 'https://graph.microsoft.com/v1.0';
 
 export const redirectUri = () => location.origin + location.pathname;
-const msTenant = () => state.settings.msTenant || (state.settings.msLoginHint.split('@')[1] || 'organizations');
+// Compte personnel (outlook.com, hotmail, live, msn) : point de connexion « consumers », le seul qui accepte ces comptes.
+const PERSONAL = /^(outlook|hotmail|live|msn)\.[a-z.]+$/i;
+const msTenant = () => {
+  const typed = (state.settings.msTenant || '').trim();
+  const domain = ((state.settings.msLoginHint || '').split('@')[1] || '').trim();
+  if (PERSONAL.test(typed) || (!typed && PERSONAL.test(domain))) return 'consumers';
+  return typed || domain || 'organizations';
+};
 const msAuthority = () => `https://login.microsoftonline.com/${encodeURIComponent(msTenant())}/oauth2/v2.0`;
 
 function readTokens() {
