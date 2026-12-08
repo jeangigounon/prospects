@@ -1,7 +1,86 @@
 {
-  "generatedAt": "2026-12-07T16:09:12Z",
+  "generatedAt": "2026-12-08T15:51:51Z",
   "jours": 14,
   "notices": [
+    {
+      "numero": "853727-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services d'études – Marché public relatif à une mission d'assistance à maîtrise d'ouvrage pour l'évolution du service public de prévention et de gestion des déchets de la Communauté de Communes du Val d'Essonne",
+      "acheteur": "Cté de Communes du Val d'Essonne",
+      "pays": "FRA",
+      "publie_le": "2026-12-08",
+      "echeance": "2027-01-11",
+      "cpv": [
+        "79311000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/853727-2026"
+    },
+    {
+      "numero": "853037-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services de conseil en gestion générale – MISSION D'ASSISTANCE GÉNÉRALE A LA GESTION DE LA SOCIÉTÉ, DE CONSEILS ET D'ACCOMPAGNEMENTS AUX PROJETS D'ÉNERGIES RENOUVELABLES",
+      "acheteur": "Syan'EnR",
+      "pays": "FRA",
+      "publie_le": "2026-12-08",
+      "echeance": "2027-01-04",
+      "cpv": [
+        "79411000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/853037-2026"
+    },
+    {
+      "numero": "851355-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services de conseil en gestion générale – REALISATION DE PRESTATIONS D’EXPERTISE, DE CONSEIL, ET D’ACCOMPAGNEMENT DU GIP SESAN ET DE SES ADHERENTS EN MATIERE DE CONTINUITE D’ACTIVITE – PAR DES EXPERTS EXPERIMENTES DU SECTEUR DE LA SANTE (SANITAIRE ET MEDICO-SOCIAL.)",
+      "acheteur": "GIP SESAN",
+      "pays": "FRA",
+      "publie_le": "2026-12-08",
+      "echeance": "2027-01-08",
+      "cpv": [
+        "79411000",
+        "80511000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/851355-2026"
+    },
+    {
+      "numero": "851015-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services d'études – Réalisation d'une étude de préfaisabilité à visée décisionnelle du Parc Agro-Industriel de Zongo (Province du Sud-Ubangi, RDC - Corridor n°6), pour le compte du projet CORAC 5-6",
+      "acheteur": "EXPERTISE FRANCE",
+      "pays": "FRA",
+      "publie_le": "2026-12-08",
+      "echeance": "2027-01-04",
+      "cpv": [
+        "79311000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/851015-2026"
+    },
+    {
+      "numero": "850818-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services d'études – Études d'aménagement d'Akula et de Mongala-Kuma (province du Sud-Ubangi, RDC) dans le cadre du projet corac 5-6 : - Lot 1 : Masterplan de la zone portuaire et étude de la zone logistique d'Akula ; - Lot 2 : Ingénierie sociale et développement urbain d'Akula, Mongala-Kuma et de son hinterland - Province du Sud-Ubangi, RDC",
+      "acheteur": "EXPERTISE FRANCE",
+      "pays": "FRA",
+      "publie_le": "2026-12-08",
+      "echeance": "2027-01-12",
+      "cpv": [
+        "79311000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/850818-2026"
+    },
+    {
+      "numero": "850698-2026",
+      "nature": "Avis de marché",
+      "titre": "Belgique – Services de publicité et de marketing – Marché public de services sous forme d’accord-cadre relatif au conseil en stratégie de communication, à la conception, à la réalisation et au déploiement de campagnes de communication et de sensibilisation",
+      "acheteur": "Commission communautaire commune à Bruxelles",
+      "pays": "BEL",
+      "publie_le": "2026-12-08",
+      "echeance": "2027-01-15",
+      "cpv": [
+        "79340000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/850698-2026"
+    },
     {
       "numero": "849935-2026",
       "nature": "Avis de marché",
@@ -455,27 +534,6 @@
         "79311000"
       ],
       "lien": "https://ted.europa.eu/fr/notice/-/detail/830723-2026"
-    },
-    {
-      "numero": "830189-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services liés aux déchets et aux ordures – Exécution de prestations de propreté, d’entretien, de collecte, de traitement, de caractérisation de déchets, de sensibilisation à la réduction et au tri des déchets des sites de la Ville de Marseille (5 lots)",
-      "acheteur": "Ville de Marseille",
-      "pays": "FRA",
-      "publie_le": "2026-11-30",
-      "echeance": "2026-12-07",
-      "cpv": [
-        "79341400",
-        "80000000",
-        "90500000",
-        "90510000",
-        "90511000",
-        "90513000",
-        "90713000",
-        "90900000",
-        "90910000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/830189-2026"
     },
     {
       "numero": "829971-2026",
@@ -1109,108 +1167,6 @@
         "79822200"
       ],
       "lien": "https://ted.europa.eu/fr/notice/-/detail/814377-2026"
-    },
-    {
-      "numero": "813807-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services d'études – Étude intégrée d’inondation multi aléas (Ruissellement urbain, submersion marine temporaire, submersion chronique, Interactions avec les réseaux et lecture AMC/ACB) et travaux topographiques",
-      "acheteur": "Communauté d'agglomération CAP Excellence",
-      "pays": "FRA",
-      "publie_le": "2026-11-23",
-      "echeance": "2026-12-24",
-      "cpv": [
-        "71351810",
-        "79311000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/813807-2026"
-    },
-    {
-      "numero": "813563-2026",
-      "nature": "Avis de marché",
-      "titre": "Belgique – Services de fourniture de données – Réception, traitement et publication de données de mesures issues du crowdsourcing portant sur la qualité et les performances des réseaux mobiles sur le territoire belge",
-      "acheteur": "Institut Belge des services postaux et des télécommunications",
-      "pays": "BEL",
-      "publie_le": "2026-11-23",
-      "echeance": "2027-01-05",
-      "cpv": [
-        "72000000",
-        "72316000",
-        "72319000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/813563-2026"
-    },
-    {
-      "numero": "813435-2026",
-      "nature": "Avis de marché",
-      "titre": "Luxembourg – Services de recherche – ESPON Mapping Priority Sectors to enhance cross-border economic cooperation (MaPS)",
-      "acheteur": "ESPON EGTC",
-      "pays": "LUX",
-      "publie_le": "2026-11-23",
-      "echeance": "2027-01-22",
-      "cpv": [
-        "73110000",
-        "79311400",
-        "79315000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/813435-2026"
-    },
-    {
-      "numero": "813145-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services d'études – RD37-PONT DU HAUT VILLAGE - DIAGNOSTIC DES FONDATIONS ET DES APPUIS, ETUDES GEOTECHNIQUE ET HYDRO-SEDIMENTAIRE",
-      "acheteur": "Conseil départemental Loire Atlantique",
-      "pays": "FRA",
-      "publie_le": "2026-11-23",
-      "echeance": "2026-12-04",
-      "cpv": [
-        "71241000",
-        "71322000",
-        "71332000",
-        "79311000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/813145-2026"
-    },
-    {
-      "numero": "812599-2026",
-      "nature": "Avis de marché",
-      "titre": "Belgique – Services d'études de marchés – Marktonderzoeken - draagvlakmetingen",
-      "acheteur": "Lantis (de naam waaronder BAM nv van publiek recht handelt)",
-      "pays": "BEL",
-      "publie_le": "2026-11-23",
-      "echeance": "2026-12-22",
-      "cpv": [
-        "79300000",
-        "79310000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/812599-2026"
-    },
-    {
-      "numero": "812176-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services de campagne publicitaire – Réalisation de campagnes digitales et médias pour la Carsat Rhône-Alpes",
-      "acheteur": "CARSAT RHONE ALPES",
-      "pays": "FRA",
-      "publie_le": "2026-11-23",
-      "echeance": "2027-01-08",
-      "cpv": [
-        "79341000",
-        "79341400"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/812176-2026"
-    },
-    {
-      "numero": "811131-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services d'études de marchés – Etude sur les nouveaux enjeux Climat et biodiversité : quels impacts pour les métiers de l'ingénierie",
-      "acheteur": "OPCO ATLAS",
-      "pays": "FRA",
-      "publie_le": "2026-11-23",
-      "echeance": "2026-12-21",
-      "cpv": [
-        "79310000",
-        "79311000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/811131-2026"
     }
   ]
 }
