@@ -1,7 +1,82 @@
 {
-  "generatedAt": "2026-12-09T18:21:08Z",
+  "generatedAt": "2026-12-10T20:07:08Z",
   "jours": 14,
   "notices": [
+    {
+      "numero": "860330-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services de réalisation d'enquêtes – Accords-cadres à bons de commande de prestations de services relatifs à la réalisation d'une enquête de satisfaction annuelle sur la qualité de service et la réalisation d'appels de courtoisie auprès des nouveaux clients locataires de PARTENORD HABITAT et PARTIMMO - Relance du lot n°2 suite à déclaration sans suite (n°26190)",
+      "acheteur": "Partenord Le groupe",
+      "pays": "FRA",
+      "publie_le": "2026-12-10",
+      "echeance": "2026-12-17",
+      "cpv": [
+        "79311200",
+        "79311210"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/860330-2026"
+    },
+    {
+      "numero": "859403-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services de conseil en relations publiques – Prestations de conseil et d’assistance en matière d’actions et de campagnes de communication à destination des usagers, en matière de relations extérieures, relations publiques, d’information interne et marque employeur, de conseils en matière de média planning et d’achats d’espaces publicitaire.",
+      "acheteur": "ACOSS ETABLISSEMENT PUBLIC",
+      "pays": "FRA",
+      "publie_le": "2026-12-10",
+      "echeance": "2027-01-11",
+      "cpv": [
+        "79340000",
+        "79341100",
+        "79341200",
+        "79416000",
+        "79416200"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/859403-2026"
+    },
+    {
+      "numero": "858641-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services d'études – Opération n°340 - NPNRU Grand Saint-Barthélemy / Grand Malpassé - Prestations intellectuelles pour l'aménagement des espaces publics de la zone Sud de la Cité SNCF à Marseille (13014)",
+      "acheteur": "SOLEAM",
+      "pays": "FRA",
+      "publie_le": "2026-12-10",
+      "echeance": "2027-01-15",
+      "cpv": [
+        "45111250",
+        "71300000",
+        "71317000",
+        "71351810",
+        "71356100",
+        "79311000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/858641-2026"
+    },
+    {
+      "numero": "857928-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services d'études – ELABORATION D'UN SCHEMA DIRECTEUR DE GESTION DES EAUX PLUVIALES, D'UN ZONAGE EAU PLUVIALE ET MISE A JOUR DU ZONAGE D'ASSAINISSEMENT",
+      "acheteur": "Communauté d'Agglomération Hénin Carvin",
+      "pays": "FRA",
+      "publie_le": "2026-12-10",
+      "echeance": "2027-01-15",
+      "cpv": [
+        "79311000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/857928-2026"
+    },
+    {
+      "numero": "857569-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services d'études – Mission de maîtrise d'œuvre pour la conception, la fabrication et l'installation de 9 postes de secours dédiés à la sécurité des zones de baignade",
+      "acheteur": "Communauté d'Agglomération Royan Atlantique",
+      "pays": "FRA",
+      "publie_le": "2026-12-10",
+      "echeance": "2027-01-04",
+      "cpv": [
+        "79311000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/857569-2026"
+    },
     {
       "numero": "857136-2026",
       "nature": "Avis de marché",
@@ -974,193 +1049,6 @@
         "79340000"
       ],
       "lien": "https://ted.europa.eu/fr/notice/-/detail/821009-2026"
-    },
-    {
-      "numero": "820447-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services de publicité et de marketing – Prestation de conseil en stratégie digitale",
-      "acheteur": "CCI ILLE ET VILAINE",
-      "pays": "FRA",
-      "publie_le": "2026-11-25",
-      "echeance": "2027-01-11",
-      "cpv": [
-        "79340000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/820447-2026"
-    },
-    {
-      "numero": "820409-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services de publicité et de marketing – BORDEAUX FETE LE VIN - Pavillon de l'Ecole du Vin de Bordeaux 2027-2029",
-      "acheteur": "CIVB",
-      "pays": "FRA",
-      "publie_le": "2026-11-25",
-      "echeance": "2027-01-04",
-      "cpv": [
-        "79340000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/820409-2026"
-    },
-    {
-      "numero": "820182-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services de conseil en gestion générale – accord cadre consultance corporate",
-      "acheteur": "RTE",
-      "pays": "FRA",
-      "publie_le": "2026-11-25",
-      "echeance": "",
-      "cpv": [
-        "79410000",
-        "79411000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/820182-2026"
-    },
-    {
-      "numero": "819671-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services de publicité et de marketing – Mushroom promotion campaign aimed at millennials in the EU",
-      "acheteur": "Groupement Européen des Producteurs de Champignons Promo",
-      "pays": "FRA",
-      "publie_le": "2026-11-25",
-      "echeance": "2026-12-04",
-      "cpv": [
-        "79310000",
-        "79340000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/819671-2026"
-    },
-    {
-      "numero": "819589-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Études de marché et recherche économique; sondages et statistiques – Soutien logistique et technique a la réalisation d’enquêtes de satisfaction restauration",
-      "acheteur": "ECONOMAT DES ARMEES",
-      "pays": "FRA",
-      "publie_le": "2026-11-25",
-      "echeance": "2027-01-05",
-      "cpv": [
-        "79300000",
-        "79342311"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/819589-2026"
-    },
-    {
-      "numero": "819490-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services de publicité – PRESTATION D'AFFICHAGE DANS LES VITRINES DES ABRIS-VOYAGEURS 2027-2030",
-      "acheteur": "Département des Deux-Sèvres",
-      "pays": "FRA",
-      "publie_le": "2026-11-25",
-      "echeance": "2026-12-28",
-      "cpv": [
-        "79341000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/819490-2026"
-    },
-    {
-      "numero": "819403-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services d'études – Prestations d’études sociologiques quantitatives dites « omnibus » dans le cadre de la mission d’observation des usages visant à éclairer le fonctionnement des secteurs de la communication audiovisuelle et numérique",
-      "acheteur": "Arcom",
-      "pays": "FRA",
-      "publie_le": "2026-11-25",
-      "echeance": "2026-12-22",
-      "cpv": [
-        "79311000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/819403-2026"
-    },
-    {
-      "numero": "819285-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services d'études – Marché composite pour la mission de Maîtrise d'Oeuvre Urbaine et Sociale (MOUS) pour l'accompagnement au relogement dans le cadre des opérations de recyclage du NPNRU du centre-ville de La Seyne-sur-Mer",
-      "acheteur": "SAGEP",
-      "pays": "FRA",
-      "publie_le": "2026-11-25",
-      "echeance": "2027-01-04",
-      "cpv": [
-        "79311000",
-        "85310000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/819285-2026"
-    },
-    {
-      "numero": "819086-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services d'études – Elaboration du plan de gestion de la sécurité sanitaire des eaux (PGSSE)",
-      "acheteur": "Communauté de Communes du Pays de Montereau",
-      "pays": "FRA",
-      "publie_le": "2026-11-25",
-      "echeance": "2027-01-08",
-      "cpv": [
-        "79311000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/819086-2026"
-    },
-    {
-      "numero": "818953-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services de publicité et de marketing – Animation et structuration de la communication pour le projet Gus",
-      "acheteur": "CIRAD",
-      "pays": "FRA",
-      "publie_le": "2026-11-25",
-      "echeance": "2026-12-17",
-      "cpv": [
-        "79340000",
-        "79416200"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/818953-2026"
-    },
-    {
-      "numero": "818657-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services d'études – ELABORATION D'UN SCHEMA DIRECTEUR DE GESTION DES EAUX PLUVIALES, D'UN ZONAGE EAU PLUVIALE ET MISE A JOUR DU ZONAGE D'ASSAINISSEMENT",
-      "acheteur": "Communauté d'Agglomération Hénin Carvin",
-      "pays": "FRA",
-      "publie_le": "2026-11-25",
-      "echeance": "2026-12-28",
-      "cpv": [
-        "79311000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/818657-2026"
-    },
-    {
-      "numero": "818272-2026",
-      "nature": "Avis de marché",
-      "titre": "Belgique – Services de conseil en gestion générale – Services sous forme d’accord-cadre pour la promotion de la gouvernance des corridors dans une approche territoriale intégrée",
-      "acheteur": "Enabel",
-      "pays": "BEL",
-      "publie_le": "2026-11-25",
-      "echeance": "2027-01-19",
-      "cpv": [
-        "79411000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/818272-2026"
-    },
-    {
-      "numero": "818270-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services de conseil en développement des entreprises – réalisation de prestations de conseil et d'assistance au profit du Domaine national de Chambord dans le cadre du déploiement de sa stratégie de levée de fonds à l'international",
-      "acheteur": "Domaine national de Chambord",
-      "pays": "FRA",
-      "publie_le": "2026-11-25",
-      "echeance": "",
-      "cpv": [
-        "79411100"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/818270-2026"
-    },
-    {
-      "numero": "818150-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services d'études – Mise en oeuvre de la seconde partie du 3ème plan de gestion de l'ENS Vallée du FOSSAT 2027-2031",
-      "acheteur": "Département du Puy-de-Dôme",
-      "pays": "FRA",
-      "publie_le": "2026-11-25",
-      "echeance": "2026-12-28",
-      "cpv": [
-        "79311000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/818150-2026"
     }
   ]
 }
