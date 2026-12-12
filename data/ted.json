@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T21:21:34Z",
+  "generatedAt": "2026-12-12T20:02:07Z",
   "jours": 14,
   "notices": [
     {
@@ -951,100 +951,6 @@
         "79311000"
       ],
       "lien": "https://ted.europa.eu/fr/notice/-/detail/828128-2026"
-    },
-    {
-      "numero": "827464-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services d'études – MISSIONS D'ETUDES GEOTECHNIQUES",
-      "acheteur": "Ville de Manosque",
-      "pays": "FRA",
-      "publie_le": "2026-11-27",
-      "echeance": "2027-01-05",
-      "cpv": [
-        "79311000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/827464-2026"
-    },
-    {
-      "numero": "827345-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services d'études – Marché composite pour la mission de Maîtrise d'Oeuvre Urbaine et Sociale (MOUS) pour l'accompagnement au relogement dans le cadre des opérations de recyclage du NPNRU du centre-ville de La Seyne-sur-Mer",
-      "acheteur": "SAGEP",
-      "pays": "FRA",
-      "publie_le": "2026-11-27",
-      "echeance": "2026-12-28",
-      "cpv": [
-        "79311000",
-        "85310000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/827345-2026"
-    },
-    {
-      "numero": "826820-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services de conseil en développement des entreprises – RESEAU D'EXPERT 3.0",
-      "acheteur": "MARTINIQUE DÉVELOPPEMENT",
-      "pays": "FRA",
-      "publie_le": "2026-11-27",
-      "echeance": "2026-12-28",
-      "cpv": [
-        "79411100",
-        "79998000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/826820-2026"
-    },
-    {
-      "numero": "826456-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services d'études – RENFORCEMENT ET SECURISATION DE LA TETE MORTE DU FIUMORBU -TRONCON II-MISSION GEOTECHNIQUEG4 EN SS3",
-      "acheteur": "Office d'Equipement Hydraulique de Corse",
-      "pays": "FRA",
-      "publie_le": "2026-11-27",
-      "echeance": "2027-01-08",
-      "cpv": [
-        "45111250",
-        "79311000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/826456-2026"
-    },
-    {
-      "numero": "826040-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services d'études – Maitrise d'oeuvre pour la réhabilitation de la halle des deux rives-.",
-      "acheteur": "Troyes Champagne Metropole",
-      "pays": "FRA",
-      "publie_le": "2026-11-27",
-      "echeance": "2026-12-28",
-      "cpv": [
-        "79311000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/826040-2026"
-    },
-    {
-      "numero": "824854-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services d'études de marchés – RECRUTEMENT ET DÉDOMMAGEMENT DE CONSOMMATEURS PARTICIPANT AUX EXPÉRIMENTATIONS DE LA ZONE EXPÉRIMENTALE DE VENTE (ZEV) DU CTIFL",
-      "acheteur": "CTIFL",
-      "pays": "FRA",
-      "publie_le": "2026-11-27",
-      "echeance": "2027-01-08",
-      "cpv": [
-        "79310000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/824854-2026"
-    },
-    {
-      "numero": "824788-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services de publicité et de marketing – Programme de promotion blé-farine-levure-pain France et Belgique 2028-2030",
-      "acheteur": "ASSOCIATION INTERCEREALES",
-      "pays": "FRA",
-      "publie_le": "2026-11-27",
-      "echeance": "2027-01-09",
-      "cpv": [
-        "79340000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/824788-2026"
     }
   ]
 }
