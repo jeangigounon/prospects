@@ -1,7 +1,136 @@
 {
-  "generatedAt": "2026-12-12T20:02:07Z",
+  "generatedAt": "2026-12-14T21:30:26Z",
   "jours": 14,
   "notices": [
+    {
+      "numero": "868004-2026",
+      "nature": "Avis de marché",
+      "titre": "Belgique – Services de publicité et de marketing – Raamovereenkomst voor verspreiding van affiches in een eigen netwerk op het grondgebied stad Antwerpen en de randgemeenten",
+      "acheteur": "Antwerpen",
+      "pays": "BEL",
+      "publie_le": "2026-12-14",
+      "echeance": "2027-01-20",
+      "cpv": [
+        "79340000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/868004-2026"
+    },
+    {
+      "numero": "867482-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services de publicité et de marketing – Animation et structuration de la communication pour le projet Gus",
+      "acheteur": "CIRAD",
+      "pays": "FRA",
+      "publie_le": "2026-12-14",
+      "echeance": "2027-01-14",
+      "cpv": [
+        "79340000",
+        "79416200"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/867482-2026"
+    },
+    {
+      "numero": "866402-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services de publicité – ACCORD CADRE DE PRESTATIONS DE CONSEIL STRATEGIQUE ET OPERATIONNEL, D’ACHAT D’ESPACES DIGITAUX, CREATION DE SUPPORTS ET DE REALISATION D’ACTIONS DE COMMUNICATION ET PRESTATIONS ASSOCIEES POUR L’AGENCE DE SANTE DE GUADELOUPE, SAINT MARTIN, SAINT BARTHELEMY",
+      "acheteur": "ARS971",
+      "pays": "FRA",
+      "publie_le": "2026-12-14",
+      "echeance": "2026-12-22",
+      "cpv": [
+        "79341000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/866402-2026"
+    },
+    {
+      "numero": "866118-2026",
+      "nature": "Avis de marché",
+      "titre": "Luxembourg – Services de conseil en gestion générale – MISE EN OEUVRE DES RECOMMANDATIONS ISSUES DE L’AUDIT SUR LE DÉPARTEMENT ÉTRANGERS DE LA DIRECTION GÉNÉRALE DE L’IMMIGRATION",
+      "acheteur": "Ministère des Affaires Intérieures",
+      "pays": "LUX",
+      "publie_le": "2026-12-14",
+      "echeance": "2026-12-21",
+      "cpv": [
+        "79411000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/866118-2026"
+    },
+    {
+      "numero": "865405-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services de conseils en publicité – Prestations d'achat d'espaces médias liés au recrutement et de conseil en ressources humaines pour le compte du CNFPT",
+      "acheteur": "CNFPT - Direction de l'achat public",
+      "pays": "FRA",
+      "publie_le": "2026-12-14",
+      "echeance": "2027-01-12",
+      "cpv": [
+        "79341100",
+        "79414000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/865405-2026"
+    },
+    {
+      "numero": "865404-2026",
+      "nature": "Avis de marché",
+      "titre": "Belgique – Services de conseil en gestion générale – Services de consultation pour le développement d’outils et de méthodologies pour la gestion financière publique adaptée au climat",
+      "acheteur": "Enabel",
+      "pays": "BEL",
+      "publie_le": "2026-12-14",
+      "echeance": "2027-01-11",
+      "cpv": [
+        "79411000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/865404-2026"
+    },
+    {
+      "numero": "865074-2026",
+      "nature": "Avis de marché",
+      "titre": "Belgique – Services de conseil en gestion générale – Services de consultation pour la conception et la mise en œuvre d’un programme national de renforcement des capacités de gestion financière publique et de formation en cours d’emploi axé sur le climat",
+      "acheteur": "Enabel",
+      "pays": "BEL",
+      "publie_le": "2026-12-14",
+      "echeance": "2027-01-11",
+      "cpv": [
+        "79411000",
+        "80522000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/865074-2026"
+    },
+    {
+      "numero": "864813-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services d'organisation d'événements – Organisation de l'Évènement Vignobles en Seine",
+      "acheteur": "CNIV (Comité National des Interprofessions des vins )",
+      "pays": "FRA",
+      "publie_le": "2026-12-14",
+      "echeance": "2027-01-08",
+      "cpv": [
+        "79341000",
+        "79952000",
+        "79952100",
+        "79956000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/864813-2026"
+    },
+    {
+      "numero": "864708-2026",
+      "nature": "Avis de marché",
+      "titre": "Belgique – Services de conseils en publicité – European Capitals of Tourism",
+      "acheteur": "European Commission, DG MOVE - Mobility and Transport",
+      "pays": "BEL",
+      "publie_le": "2026-12-14",
+      "echeance": "2027-01-18",
+      "cpv": [
+        "79341100",
+        "79341200",
+        "79341400",
+        "79342100",
+        "79342200",
+        "79950000",
+        "79952100"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/864708-2026"
+    },
     {
       "numero": "864356-2026",
       "nature": "Avis de marché",
@@ -830,19 +959,6 @@
         "79311000"
       ],
       "lien": "https://ted.europa.eu/fr/notice/-/detail/830723-2026"
-    },
-    {
-      "numero": "829971-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services d'études – 2026M0296 - Plans de gestion des Parcs naturels départementaux",
-      "acheteur": "CG des A-M - Direction de l'Environnement de la Gestion des Risques",
-      "pays": "FRA",
-      "publie_le": "2026-11-30",
-      "echeance": "2026-12-11",
-      "cpv": [
-        "79311000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/829971-2026"
     },
     {
       "numero": "829814-2026",
