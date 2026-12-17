@@ -1,7 +1,288 @@
 {
-  "generatedAt": "2026-12-16T00:42:25Z",
+  "generatedAt": "2026-12-17T11:13:54Z",
   "jours": 14,
   "notices": [
+    {
+      "numero": "880067-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services d'enquête téléphonique – Réalisation de sondages : études qualitatives et quantitatives auprès des habitants de la Région Provence-Alpes-Côte d'Azur",
+      "acheteur": "Région Provence-Alpes-Côte d'Azur",
+      "pays": "FRA",
+      "publie_le": "2026-12-17",
+      "echeance": "2027-02-01",
+      "cpv": [
+        "79311210",
+        "79320000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/880067-2026"
+    },
+    {
+      "numero": "879921-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Conseil en affaires et en gestion et services connexes – Accompagnement -Conseil des entreprises du Territoire de la Communauté urbaine Grand Paris Seine &amp;amp; Oise",
+      "acheteur": "CU Grand Paris Seine & Oise",
+      "pays": "FRA",
+      "publie_le": "2026-12-17",
+      "echeance": "2027-01-25",
+      "cpv": [
+        "79400000",
+        "79411100",
+        "79414000",
+        "90712000",
+        "90713000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/879921-2026"
+    },
+    {
+      "numero": "879129-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services de conception de sites WWW (World Wide Web) – MARCHE DE COMMUNICATION",
+      "acheteur": "CDC MEDULLIENNE",
+      "pays": "FRA",
+      "publie_le": "2026-12-17",
+      "echeance": "2027-01-22",
+      "cpv": [
+        "72413000",
+        "79341000",
+        "79823000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/879129-2026"
+    },
+    {
+      "numero": "879080-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services d'études – ETUDES ENVIRONNEMENTALES ET ASSISTANCE A MAITRISE D'OUVRAGE EN ETUDES ENVIRONNEMENTALES",
+      "acheteur": "CA GPS SEINE ESSONNE SENART",
+      "pays": "FRA",
+      "publie_le": "2026-12-17",
+      "echeance": "2027-01-25",
+      "cpv": [
+        "79311000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/879080-2026"
+    },
+    {
+      "numero": "878618-2026",
+      "nature": "Avis de marché",
+      "titre": "Belgique – Services de formation – Coordination et mise en œuvre du dispositif « Mon Bagage Numérique »",
+      "acheteur": "Tourisme Wallonie",
+      "pays": "BEL",
+      "publie_le": "2026-12-17",
+      "echeance": "2027-01-25",
+      "cpv": [
+        "72415000",
+        "79411100",
+        "80500000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/878618-2026"
+    },
+    {
+      "numero": "878549-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Études de faisabilité, service de conseil, analyse – Marché de prestations intellectuelles pour le projet BNR (Bibliothèque numérique de référence) des bibliothèques de Chambéry",
+      "acheteur": "Ville de Chambéry",
+      "pays": "FRA",
+      "publie_le": "2026-12-17",
+      "echeance": "2027-01-21",
+      "cpv": [
+        "71241000",
+        "72212190",
+        "79311000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/878549-2026"
+    },
+    {
+      "numero": "878276-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services d'études de marchés – EVALUATION SURVEY: AWARENESS, IMAGE, CONSUMPTION OF WINE IN CHINA, SOUTH KOREA, TAIWAN, THAILAND AND VIETNAM, 2027-2029",
+      "acheteur": "CIVB",
+      "pays": "FRA",
+      "publie_le": "2026-12-17",
+      "echeance": "2027-01-29",
+      "cpv": [
+        "79310000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/878276-2026"
+    },
+    {
+      "numero": "877634-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services de publicité – ACCORD CADRE DE PRESTATIONS DE CONSEIL STRATEGIQUE ET OPERATIONNEL, D’ACHAT D’ESPACES DIGITAUX, CREATION DE SUPPORTS ET DE REALISATION D’ACTIONS DE COMMUNICATION ET PRESTATIONS ASSOCIEES POUR L’AGENCE DE SANTE DE GUADELOUPE, SAINT MARTIN, SAINT BARTHELEMY",
+      "acheteur": "ARS971",
+      "pays": "FRA",
+      "publie_le": "2026-12-17",
+      "echeance": "2026-12-22",
+      "cpv": [
+        "79341000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/877634-2026"
+    },
+    {
+      "numero": "877551-2026",
+      "nature": "Pré-information",
+      "titre": "Belgique – Services statistiques – Consolidation and development of the existing European Higher Education Sector Observatory",
+      "acheteur": "European Education and Culture Executive Agency (EACEA) , EACEA - European Education and Culture Executive Agency",
+      "pays": "BEL",
+      "publie_le": "2026-12-17",
+      "echeance": "",
+      "cpv": [
+        "72316000",
+        "79330000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/877551-2026"
+    },
+    {
+      "numero": "877541-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services de publicité et de marketing – SERVICES DE CONSEIL EN PUBLICITE pour les Vins de Bordeaux, FRANCE 2027-2029",
+      "acheteur": "CIVB",
+      "pays": "FRA",
+      "publie_le": "2026-12-17",
+      "echeance": "2027-01-29",
+      "cpv": [
+        "79340000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/877541-2026"
+    },
+    {
+      "numero": "877399-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services d'impression – Impression des supports de communication et prospection publicitaire du magazine municipal La Tribune",
+      "acheteur": "Mairie de Villeneuve d'Ascq",
+      "pays": "FRA",
+      "publie_le": "2026-12-17",
+      "echeance": "2027-01-19",
+      "cpv": [
+        "79341200",
+        "79810000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/877399-2026"
+    },
+    {
+      "numero": "876728-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services de conseil en développement des entreprises – Réalisation de diagnostics 360 auprès d'entreprises de la Région Grand Est",
+      "acheteur": "Région Grand Est",
+      "pays": "FRA",
+      "publie_le": "2026-12-17",
+      "echeance": "2027-01-25",
+      "cpv": [
+        "71620000",
+        "79411100"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/876728-2026"
+    },
+    {
+      "numero": "876565-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services de publicité – Mise à disposition, pose, entretien, maintenance et exploitation de mobilier urbain pour l’affichage publicitaire et non publicitaire de la Ville de LANESTER",
+      "acheteur": "VILLE DE LANESTER",
+      "pays": "FRA",
+      "publie_le": "2026-12-17",
+      "echeance": "2027-01-20",
+      "cpv": [
+        "79341000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/876565-2026"
+    },
+    {
+      "numero": "876002-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Étude de faisabilité – Accord cadre d'études de faisabilité photovoltaïque",
+      "acheteur": "SAINT-ETIENNE METROPOLE, Ville de Saint Etienne",
+      "pays": "FRA",
+      "publie_le": "2026-12-17",
+      "echeance": "2027-01-20",
+      "cpv": [
+        "79314000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/876002-2026"
+    },
+    {
+      "numero": "875854-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services liés aux déchets et aux ordures – Programme de sensibilisation et de communication engageante visant à améliorer les performances de tri sur les quatre territoires adhérents du SMITOM du Nord Seine-et-Marne",
+      "acheteur": "SMITOM du Nord Seine-et-Marne",
+      "pays": "FRA",
+      "publie_le": "2026-12-17",
+      "echeance": "2027-01-28",
+      "cpv": [
+        "71800000",
+        "79342311",
+        "79970000",
+        "80540000",
+        "80590000",
+        "90500000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/875854-2026"
+    },
+    {
+      "numero": "875649-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services de conseils en publicité – Prestations de média planning pour la Direction de la communication du Conservatoire national des arts et métiers (Cnam)",
+      "acheteur": "Conservatoire National des arts et métiers",
+      "pays": "FRA",
+      "publie_le": "2026-12-17",
+      "echeance": "2027-01-25",
+      "cpv": [
+        "79341100"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/875649-2026"
+    },
+    {
+      "numero": "875366-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services d'études – Réalisation d'une étude de préfaisabilité à visée décisionnelle du Parc Agro-Industriel de Zongo (Province du Sud-Ubangi, RDC - Corridor n°6), pour le compte du projet CORAC 5-6",
+      "acheteur": "EXPERTISE FRANCE",
+      "pays": "FRA",
+      "publie_le": "2026-12-17",
+      "echeance": "2027-01-08",
+      "cpv": [
+        "79311000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/875366-2026"
+    },
+    {
+      "numero": "875195-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services d'études – La présente consultation concerne la réalisation de schémas directeurs (SDA et SDAEP), de plans de gestion (PGSSE) et de diagnostics d'accès à l'eau",
+      "acheteur": "HERAULT INGENIERIE",
+      "pays": "FRA",
+      "publie_le": "2026-12-17",
+      "echeance": "2027-01-18",
+      "cpv": [
+        "71300000",
+        "71335000",
+        "79311000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/875195-2026"
+    },
+    {
+      "numero": "875086-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services d'études – MISSION DE SUIVI-ANIMATION D’UNE OPÉRATION PROGRAMMÉE D’AMÉLIORATION DE L’HABITAT ET DE RENOUVELLEMENT URBAIN SUR 6 CENTRES BOURGS",
+      "acheteur": "Communauté de communes de Lacq-Orthez",
+      "pays": "FRA",
+      "publie_le": "2026-12-17",
+      "echeance": "2027-01-20",
+      "cpv": [
+        "79311000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/875086-2026"
+    },
+    {
+      "numero": "875006-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services de recherche sociale – Étude LUDOPATHO – Régulation de l’offre de jeux d’argent en ligne et stratégies d’influence des opérateurs en Europe",
+      "acheteur": "Tribunal administratif de Paris",
+      "pays": "FRA",
+      "publie_le": "2026-12-17",
+      "echeance": "2027-01-22",
+      "cpv": [
+        "79315000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/875006-2026"
+    },
     {
       "numero": "874240-2026",
       "nature": "Avis de marché",
@@ -900,45 +1181,6 @@
         "79311000"
       ],
       "lien": "https://ted.europa.eu/fr/notice/-/detail/839396-2026"
-    },
-    {
-      "numero": "838891-2026",
-      "nature": "Avis de marché",
-      "titre": "Belgique – Services de recherche sociale – TESTING ADVANCED DATA-COLLECTION METHODS FOR LARGE-SCALE IMPACT ASSESSMENT OF EU-SUPPORTED MICROFINANCE AND SOCIAL ENTERPRISES",
-      "acheteur": "European Commission, DG EMPL - Employment, Social Affairs and Inclusion",
-      "pays": "BEL",
-      "publie_le": "2026-12-02",
-      "echeance": "2027-01-18",
-      "cpv": [
-        "79315000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/838891-2026"
-    },
-    {
-      "numero": "836425-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services de conception d'études – Accord cadre - Études VA Connexes ES 03",
-      "acheteur": "SNCF RESEAU",
-      "pays": "FRA",
-      "publie_le": "2026-12-02",
-      "echeance": "",
-      "cpv": [
-        "79311100"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/836425-2026"
-    },
-    {
-      "numero": "835734-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services d'études de marchés – MISSIONS D'ASSISTANCE AUX OPÉRATIONS URBAINES",
-      "acheteur": "Ville de Vénissieux",
-      "pays": "FRA",
-      "publie_le": "2026-12-02",
-      "echeance": "2026-12-21",
-      "cpv": [
-        "79310000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/835734-2026"
     }
   ]
 }
