@@ -1,7 +1,157 @@
 {
-  "generatedAt": "2026-12-17T11:13:54Z",
+  "generatedAt": "2026-12-18T10:46:32Z",
   "jours": 14,
   "notices": [
+    {
+      "numero": "884875-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services d'études – Mission de MAÎTRISE D'OEUVRE, dans le cadre du projet de Rénovation thermique extérieure des espaces de Formation (bât. principal) et de l'hébergement au CFA de COUTANCES",
+      "acheteur": "BATIMENT CFA NORMANDIE",
+      "pays": "FRA",
+      "publie_le": "2026-12-18",
+      "echeance": "",
+      "cpv": [
+        "79311000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/884875-2026"
+    },
+    {
+      "numero": "884610-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services de conseil en gestion générale – MISSION DE SUIVI-ANIMATION DU PLAN DE SAUVEGARDE DE LA COPROPRIETE DE L'ORME",
+      "acheteur": "COMMUNE DE VILLIERS LE BEL",
+      "pays": "FRA",
+      "publie_le": "2026-12-18",
+      "echeance": "2027-01-29",
+      "cpv": [
+        "71241000",
+        "71356300",
+        "79411000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/884610-2026"
+    },
+    {
+      "numero": "884037-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services d'études – Service public des spectacles tauromachiques de la Ville de Nîmes : mission d'assistance au choix du mode de gestion et à sa mise en œuvre",
+      "acheteur": "Ville de Nîmes",
+      "pays": "FRA",
+      "publie_le": "2026-12-18",
+      "echeance": "2027-01-04",
+      "cpv": [
+        "79311000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/884037-2026"
+    },
+    {
+      "numero": "883780-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services d'études – Etude globale d'aménagement de l'Ecomusée de Cuzals : études préalables, préprogrammation, schéma directeur, programmation, études environnementales et réglementaires",
+      "acheteur": "DEPARTEMENT DU LOT",
+      "pays": "FRA",
+      "publie_le": "2026-12-18",
+      "echeance": "2027-02-12",
+      "cpv": [
+        "79311000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/883780-2026"
+    },
+    {
+      "numero": "883604-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services de conseil en gestion générale – Marché n°2026-54 - Assistance à maîtrise d'ouvrage (AMOA) Finance : transformation des processus de facturation clients, d'encaissement et de recouvrement",
+      "acheteur": "Coallia",
+      "pays": "FRA",
+      "publie_le": "2026-12-18",
+      "echeance": "2027-01-14",
+      "cpv": [
+        "79411000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/883604-2026"
+    },
+    {
+      "numero": "883141-2026",
+      "nature": "Avis de marché",
+      "titre": "Belgique – Services de recherche économique – Marché public de services relatif à “la mission d’opérationnalisation d’un dispositif d’intelligence économique et données investisseurs du Couloir Vert – CONNECT”",
+      "acheteur": "Enabel",
+      "pays": "BEL",
+      "publie_le": "2026-12-18",
+      "echeance": "2027-01-25",
+      "cpv": [
+        "79311400"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/883141-2026"
+    },
+    {
+      "numero": "883007-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services d'études – Service public des spectacles tauromachiques de la Ville de Nîmes : mission d'assistance au choix du mode de gestion et à sa mise en œuvre",
+      "acheteur": "Ville de Nîmes",
+      "pays": "FRA",
+      "publie_le": "2026-12-18",
+      "echeance": "2027-01-04",
+      "cpv": [
+        "79311000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/883007-2026"
+    },
+    {
+      "numero": "882769-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services de conseils en publicité – Stratégie média et achat d'espaces publicitaires (print et digital) pour les campagnes de communication de l'établissement public territorial d'Est Ensemble",
+      "acheteur": "EPT Est Ensemble",
+      "pays": "FRA",
+      "publie_le": "2026-12-18",
+      "echeance": "2027-02-01",
+      "cpv": [
+        "79341100",
+        "79341400"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/882769-2026"
+    },
+    {
+      "numero": "882725-2026",
+      "nature": "Avis de marché",
+      "titre": "Belgique – Services de recherche et développement et services de conseil connexes – European network of legal experts in gender equality, disability and non-discrimination",
+      "acheteur": "European Commission, DG JUST - Justice and Consumers",
+      "pays": "BEL",
+      "publie_le": "2026-12-18",
+      "echeance": "2027-01-22",
+      "cpv": [
+        "73000000",
+        "79315000",
+        "79951000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/882725-2026"
+    },
+    {
+      "numero": "881876-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services d'études – Assistance technique, autosurveillance, métrologie, suivi des procédés et accompagnement réglementaire des systèmes d'assainissement collectif.",
+      "acheteur": "CC SARTENAIS VALINCO TARAVO",
+      "pays": "FRA",
+      "publie_le": "2026-12-18",
+      "echeance": "2027-01-29",
+      "cpv": [
+        "79311000",
+        "90480000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/881876-2026"
+    },
+    {
+      "numero": "880647-2026",
+      "nature": "Avis de marché",
+      "titre": "Belgique – Services d'études – MISSION D'ETUDE POUR LA REMISE EN CONFORMITE DES INSTALLATIONS GAZ ET ELECTRICITE",
+      "acheteur": "La Sambrienne",
+      "pays": "BEL",
+      "publie_le": "2026-12-18",
+      "echeance": "2027-02-04",
+      "cpv": [
+        "71241000",
+        "79311000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/880647-2026"
+    },
     {
       "numero": "880067-2026",
       "nature": "Avis de marché",
@@ -1102,85 +1252,6 @@
         "79310000"
       ],
       "lien": "https://ted.europa.eu/fr/notice/-/detail/843050-2026"
-    },
-    {
-      "numero": "842772-2026",
-      "nature": "Avis de marché",
-      "titre": "Belgique – Services d'études – Strategisch programma Westrand - project kanaalzone west - aanstellen ontwerper.",
-      "acheteur": "Gemeente Beerse",
-      "pays": "BEL",
-      "publie_le": "2026-12-03",
-      "echeance": "2026-12-11",
-      "cpv": [
-        "71220000",
-        "71241000",
-        "71242000",
-        "71243000",
-        "71244000",
-        "71300000",
-        "71311210",
-        "71311300",
-        "71320000",
-        "71355000",
-        "71400000",
-        "73110000",
-        "75130000",
-        "79311000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/842772-2026"
-    },
-    {
-      "numero": "840851-2026",
-      "nature": "Avis de marché",
-      "titre": "Belgique – Services de conseil en gestion générale – Services de consultation pour la conception et la mise en œuvre d’un programme national de renforcement des capacités de gestion financière publique et de formation en cours d’emploi axé sur le climat",
-      "acheteur": "Enabel",
-      "pays": "BEL",
-      "publie_le": "2026-12-03",
-      "echeance": "2027-01-11",
-      "cpv": [
-        "79411000",
-        "80522000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/840851-2026"
-    },
-    {
-      "numero": "840491-2026",
-      "nature": "Avis de marché",
-      "titre": "Belgique – Services de conseil en gestion générale – Services de consultation pour le développement d’outils et de méthodologies pour la gestion financière publique adaptée au climat",
-      "acheteur": "Enabel",
-      "pays": "BEL",
-      "publie_le": "2026-12-03",
-      "echeance": "2027-01-11",
-      "cpv": [
-        "79411000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/840491-2026"
-    },
-    {
-      "numero": "840177-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services d'études – MISSION D'ASSISTANCE AU MAITRE D'OUVRAGE POUR L'ACCOMPAGNEMENT ET L'ANIMATION DU DIALOGUE CITOYEN DANS LE CADRE DU PROJET D'AMENAGEMENT DU BAS CHANTENAY",
-      "acheteur": "Nantes Métropole Amenagement",
-      "pays": "FRA",
-      "publie_le": "2026-12-03",
-      "echeance": "2027-01-04",
-      "cpv": [
-        "79311000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/840177-2026"
-    },
-    {
-      "numero": "839396-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services d'études – ACCORD-CADRE DE MISE EN PLACE, DE REALISATION, D’EXPLOITATION ET DE SUIVI DE DISPOSITIFS D’ETUDES DES PUBLICS DU MUSEE DU QUAI BRANLY - JACQUES CHIRAC",
-      "acheteur": "EPMQB",
-      "pays": "FRA",
-      "publie_le": "2026-12-03",
-      "echeance": "2027-01-14",
-      "cpv": [
-        "79311000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/839396-2026"
     }
   ]
 }
