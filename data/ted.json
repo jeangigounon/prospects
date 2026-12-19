@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T10:46:32Z",
+  "generatedAt": "2026-12-19T10:16:23Z",
   "jours": 14,
   "notices": [
     {
@@ -1186,72 +1186,6 @@
         "79340000"
       ],
       "lien": "https://ted.europa.eu/fr/notice/-/detail/847056-2026"
-    },
-    {
-      "numero": "846300-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services de campagne publicitaire – Réalisation de campagnes digitales et médias pour la Carsat Rhône-Alpes",
-      "acheteur": "CARSAT RHONE ALPES",
-      "pays": "FRA",
-      "publie_le": "2026-12-04",
-      "echeance": "2027-01-11",
-      "cpv": [
-        "79341000",
-        "79341400"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/846300-2026"
-    },
-    {
-      "numero": "846220-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services de campagne publicitaire – Prestation d'accompagnement sur les campagnes publicitaires en ligne et organisation de jeux en ligne",
-      "acheteur": "Département de la Seine-Maritime",
-      "pays": "FRA",
-      "publie_le": "2026-12-04",
-      "echeance": "2027-01-04",
-      "cpv": [
-        "79341400"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/846220-2026"
-    },
-    {
-      "numero": "845974-2026",
-      "nature": "Avis de marché",
-      "titre": "Belgique – Services d'études – Strategisch programma Westrand - project kanaalzone west - aanstellen ontwerper.",
-      "acheteur": "Gemeente Beerse",
-      "pays": "BEL",
-      "publie_le": "2026-12-04",
-      "echeance": "2026-12-11",
-      "cpv": [
-        "71220000",
-        "71241000",
-        "71242000",
-        "71243000",
-        "71244000",
-        "71300000",
-        "71311210",
-        "71311300",
-        "71320000",
-        "71355000",
-        "71400000",
-        "73110000",
-        "75130000",
-        "79311000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/845974-2026"
-    },
-    {
-      "numero": "843050-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services d'études de marchés – Prestations d’assistance pour la passation et le suivi de contrats de concessions relatives à des aires de service sur le domaine public du réseau routier national (RRN) non concédé de la Direction des Routes Ile de France (DIRIF)",
-      "acheteur": "Direction régionale et interdépartementale de l'Environnement, de l’Aménagement et des Transports d’Île-de-France",
-      "pays": "FRA",
-      "publie_le": "2026-12-04",
-      "echeance": "2027-01-08",
-      "cpv": [
-        "79310000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/843050-2026"
     }
   ]
 }
