@@ -1,7 +1,181 @@
 {
-  "generatedAt": "2026-12-19T10:16:23Z",
+  "generatedAt": "2026-12-21T12:17:17Z",
   "jours": 14,
   "notices": [
+    {
+      "numero": "889946-2026",
+      "nature": "Avis de marché",
+      "titre": "Belgique – Services de recherche sociale – TESTING ADVANCED DATA-COLLECTION METHODS FOR LARGE-SCALE IMPACT ASSESSMENT OF EU-SUPPORTED MICROFINANCE AND SOCIAL ENTERPRISES",
+      "acheteur": "European Commission, DG EMPL - Employment, Social Affairs and Inclusion",
+      "pays": "BEL",
+      "publie_le": "2026-12-21",
+      "echeance": "2027-02-05",
+      "cpv": [
+        "79315000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/889946-2026"
+    },
+    {
+      "numero": "889736-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services de conseils en publicité – Définition de la stratégie de communication France des vins de Loire et du plan d'actions 2027 - 2030",
+      "acheteur": "INTERLOIRE",
+      "pays": "FRA",
+      "publie_le": "2026-12-21",
+      "echeance": "",
+      "cpv": [
+        "79340000",
+        "79341100",
+        "79413000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/889736-2026"
+    },
+    {
+      "numero": "889505-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services d'études – RÉALISATION DE PRESTATIONS D’ÉTUDES URBAINES À VISÉE PRÉ-OPÉRATIONNELLE",
+      "acheteur": "Ville de Marseille",
+      "pays": "FRA",
+      "publie_le": "2026-12-21",
+      "echeance": "2027-01-29",
+      "cpv": [
+        "79311000",
+        "79314000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/889505-2026"
+    },
+    {
+      "numero": "889211-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services d'analyses d'enquêtes – Comptages et observations terrain des déplacements tous modes et enquêtes stationnement de la métropole grenobloise. Réalisation d'étude de trafic FCD : comptages, temps de parcours, Origine-destination",
+      "acheteur": "GRENOBLE ALPES METROPOLE",
+      "pays": "FRA",
+      "publie_le": "2026-12-21",
+      "echeance": "2027-02-01",
+      "cpv": [
+        "30144300",
+        "72316000",
+        "79311300"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/889211-2026"
+    },
+    {
+      "numero": "888980-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services d'études – Gestion administrative et financière des programmes division Climat",
+      "acheteur": "Agence Française du développement",
+      "pays": "FRA",
+      "publie_le": "2026-12-21",
+      "echeance": "2027-01-18",
+      "cpv": [
+        "79311000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/888980-2026"
+    },
+    {
+      "numero": "887994-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services d'études – Mission de maîtrise d'œuvre pour la conception, la fabrication et l'installation de 9 postes de secours dédiés à la sécurité des zones de baignade",
+      "acheteur": "Communauté d'Agglomération Royan Atlantique",
+      "pays": "FRA",
+      "publie_le": "2026-12-21",
+      "echeance": "2027-01-04",
+      "cpv": [
+        "79311000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/887994-2026"
+    },
+    {
+      "numero": "887182-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services d'études – MISSION D'ASSISTANCE AU MAITRE D'OUVRAGE POUR L'ACCOMPAGNEMENT ET L'ANIMATION DU DIALOGUE CITOYEN DANS LE CADRE DU PROJET D'AMENAGEMENT DU BAS CHANTENAY",
+      "acheteur": "Nantes Métropole Amenagement",
+      "pays": "FRA",
+      "publie_le": "2026-12-21",
+      "echeance": "2027-01-11",
+      "cpv": [
+        "79311000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/887182-2026"
+    },
+    {
+      "numero": "886764-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services de publicité et de marketing – Marché de communication et supports promotionnels de la destination La Réunion",
+      "acheteur": "Comité Réunionnais du Tourisme",
+      "pays": "FRA",
+      "publie_le": "2026-12-21",
+      "echeance": "2027-01-29",
+      "cpv": [
+        "39294100",
+        "79340000",
+        "79341000",
+        "79342200",
+        "79810000",
+        "92312211"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/886764-2026"
+    },
+    {
+      "numero": "886634-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services d'études – Étude intégrée d’inondation multi aléas (Ruissellement urbain, submersion marine temporaire, submersion chronique, Interactions avec les réseaux et lecture AMC/ACB) et travaux topographiques",
+      "acheteur": "Communauté d'agglomération CAP Excellence",
+      "pays": "FRA",
+      "publie_le": "2026-12-21",
+      "echeance": "2027-01-15",
+      "cpv": [
+        "71351810",
+        "79311000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/886634-2026"
+    },
+    {
+      "numero": "886252-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services de conseil en développement des entreprises – Prestations de conseil et d'accompagnement en intelligence stratégique territoriale, transitions et mutations économiques des entreprises et des territoires",
+      "acheteur": "REGION NORMANDIE",
+      "pays": "FRA",
+      "publie_le": "2026-12-21",
+      "echeance": "2027-02-01",
+      "cpv": [
+        "79411100"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/886252-2026"
+    },
+    {
+      "numero": "886038-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services de conseil en systèmes informatiques et conseils techniques – Prestations de formation, d'accompagnement, d'audit, de gouvernance et de sécurisation des usages de l'intelligence artificielle au bénéfice d'UNICANCER, des Centres de lutte contre le cancer et des établissements affiliés",
+      "acheteur": "UNICANCER ACHATS",
+      "pays": "FRA",
+      "publie_le": "2026-12-21",
+      "echeance": "2027-01-29",
+      "cpv": [
+        "72220000",
+        "72246000",
+        "79212000",
+        "79411000",
+        "80500000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/886038-2026"
+    },
+    {
+      "numero": "885330-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services de réparation et d'entretien – INSTALLATION, LOCATION, ENTRETIEN ET MAINTENANCE D’ABRIS-VOYAGEURS COMPRENANT L’AFFICHAGE INSTITUTIONNEL ET LA COMMERCIALISATION PUBLICITAIRE",
+      "acheteur": "Département de l'Oise",
+      "pays": "FRA",
+      "publie_le": "2026-12-21",
+      "echeance": "2027-01-21",
+      "cpv": [
+        "44212321",
+        "45233293",
+        "50000000",
+        "79341200"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/885330-2026"
+    },
     {
       "numero": "884875-2026",
       "nature": "Avis de marché",
