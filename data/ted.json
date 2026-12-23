@@ -1,7 +1,194 @@
 {
-  "generatedAt": "2026-12-22T12:01:36Z",
+  "generatedAt": "2026-12-23T11:47:42Z",
   "jours": 14,
   "notices": [
+    {
+      "numero": "899336-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Préparation du projet et de la conception, estimation des coûts – MISSION DE MAITRISE D'oeUVRE - REHABILITATION ET REAMENAGEMENT DU BATIMENT DU 21 QUAI D'AUSTERLITZ (PARIS 13E)",
+      "acheteur": "SOLENDI EXPANSION",
+      "pays": "FRA",
+      "publie_le": "2026-12-23",
+      "echeance": "2027-01-28",
+      "cpv": [
+        "71242000",
+        "71300000",
+        "79311100"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/899336-2026"
+    },
+    {
+      "numero": "898793-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services d'études – Supporting solid waste management policies and investments in Armenia",
+      "acheteur": "Agence Française du développement",
+      "pays": "FRA",
+      "publie_le": "2026-12-23",
+      "echeance": "2027-01-22",
+      "cpv": [
+        "79311000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/898793-2026"
+    },
+    {
+      "numero": "897826-2026",
+      "nature": "Pré-information",
+      "titre": "Grèce, Pays-Bas, Belgique, Portugal, Pologne, Bulgarie – Services de recherche et développement expérimental – Open Market Consultation (OMC) for a future Pre-Commercial Procurement (PCP) of R&D (research and development) services aimed at stimulating the development of innovative, scalable and replicable digital solutions that help cities reduce greenhouse gas emissions and progress towards their net-zero targets _ Orbit2ZERO.",
+      "acheteur": "ANAPTYXIAKI ATHINAS ANONYMI ETAIREIA - ANAPTYXIAKOS ORGANISMOS TOPIKIS AYTODIOIKISIS, Gemeente Amsterdam, Gmina Miasto Rzeszów - Urząd Miasta Rzeszowa (Municipality of Rzeszów - Rzeszów City Office), Município de Guimarães, STOLICHNA OBSHTINA, Stad Gent",
+      "pays": "BEL, BGR, GRC, NLD, POL, PRT",
+      "publie_le": "2026-12-23",
+      "echeance": "",
+      "cpv": [
+        "50111100",
+        "71311200",
+        "71314000",
+        "71314200",
+        "71314300",
+        "71315200",
+        "71354100",
+        "71354200",
+        "71410000",
+        "72200000",
+        "72212460",
+        "72314000",
+        "72316000",
+        "73100000",
+        "90711500",
+        "90712100",
+        "90731100"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/897826-2026"
+    },
+    {
+      "numero": "897485-2026",
+      "nature": "Avis de marché",
+      "titre": "Belgique – Services d'études de marchés – Data Centre Monitoring Study",
+      "acheteur": "European Commission, DG CNECT - Communications Networks, Content and Technology",
+      "pays": "BEL",
+      "publie_le": "2026-12-23",
+      "echeance": "2027-02-05",
+      "cpv": [
+        "79310000",
+        "79311200",
+        "79311300",
+        "79330000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/897485-2026"
+    },
+    {
+      "numero": "896584-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services de conseil en développement des entreprises – CONCESSION DE SERVICE PUBLIC POUR L'EXPLOITATION DE LA PEPINIERE D'ENTREPRISES DE PALENTE, DE LA PEPINIERE D'ENTREPRISES ET DE L'HOTEL D'ENTREPRISES DE TEMIS INNOVATION",
+      "acheteur": "Grand Besançon Métropole",
+      "pays": "FRA",
+      "publie_le": "2026-12-23",
+      "echeance": "",
+      "cpv": [
+        "70332200",
+        "79400000",
+        "79411100"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/896584-2026"
+    },
+    {
+      "numero": "896552-2026",
+      "nature": "Avis de marché",
+      "titre": "Luxembourg – Services statistiques – Support to the production of ecosystem accounts",
+      "acheteur": "European Commission, DG ESTAT - Eurostat",
+      "pays": "LUX",
+      "publie_le": "2026-12-23",
+      "echeance": "2027-02-09",
+      "cpv": [
+        "79330000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/896552-2026"
+    },
+    {
+      "numero": "896544-2026",
+      "nature": "Avis de marché",
+      "titre": "Tchéquie, Belgique – Études de marché et recherche économique; sondages et statistiques – Market and economic research; polling and statistics EUSPA/OP/06/26 Provision of technical and business support for space downstream market development",
+      "acheteur": "European Commission, DG DEFIS - Defence Industry and Space, European Union Agency for the Space Programme",
+      "pays": "BEL, CZE",
+      "publie_le": "2026-12-23",
+      "echeance": "2027-04-01",
+      "cpv": [
+        "79300000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/896544-2026"
+    },
+    {
+      "numero": "896337-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services d'analyses d'enquêtes – Observatoire Régional Déchets et Economie Circulaire : études et enquêtes 2027-2029",
+      "acheteur": "REGION CENTRE VAL DE LOIRE",
+      "pays": "FRA",
+      "publie_le": "2026-12-23",
+      "echeance": "2027-02-01",
+      "cpv": [
+        "79311200",
+        "79311300",
+        "79723000",
+        "90700000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/896337-2026"
+    },
+    {
+      "numero": "896215-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services d'études – Opération n°340 - NPNRU Grand Saint-Barthélemy / Grand Malpassé - Prestations intellectuelles pour l'aménagement des espaces publics de la zone Sud de la Cité SNCF à Marseille (13014)",
+      "acheteur": "SOLEAM",
+      "pays": "FRA",
+      "publie_le": "2026-12-23",
+      "echeance": "2027-01-22",
+      "cpv": [
+        "45111250",
+        "71300000",
+        "71317000",
+        "71351810",
+        "71356100",
+        "79311000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/896215-2026"
+    },
+    {
+      "numero": "895425-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services de laboratoire de recherche – ACCORD CADRE DE PRESTATIONS DE SEQUENCAGE (6 lots)",
+      "acheteur": "IRD",
+      "pays": "FRA",
+      "publie_le": "2026-12-23",
+      "echeance": "2027-01-25",
+      "cpv": [
+        "73111000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/895425-2026"
+    },
+    {
+      "numero": "894755-2026",
+      "nature": "Avis de marché",
+      "titre": "Belgique – Services de marketing – MAR - Marketingstrategische Partner",
+      "acheteur": "VRT",
+      "pays": "BEL",
+      "publie_le": "2026-12-23",
+      "echeance": "",
+      "cpv": [
+        "79342000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/894755-2026"
+    },
+    {
+      "numero": "894632-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services d'études – REALISATION D'UNE ETUDE D'EVALUATION D'UNE CAMPAGNE COLLECTIVE D'INFORMATION ET DE COMMUNICATION EN FAVEUR DU BEURRE EUROPEEN AU MOYEN-ORIENT (ARABIE SAOUDITE ET EMIRATS ARABES UNIS) 2027-2029",
+      "acheteur": "Centre National Interprofessionnel de l'Economie Laitière (CNIEL)",
+      "pays": "FRA",
+      "publie_le": "2026-12-23",
+      "echeance": "2027-01-25",
+      "cpv": [
+        "79311000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/894632-2026"
+    },
     {
       "numero": "894383-2026",
       "nature": "Avis de marché",
@@ -599,19 +786,6 @@
       "lien": "https://ted.europa.eu/fr/notice/-/detail/878276-2026"
     },
     {
-      "numero": "877634-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services de publicité – ACCORD CADRE DE PRESTATIONS DE CONSEIL STRATEGIQUE ET OPERATIONNEL, D’ACHAT D’ESPACES DIGITAUX, CREATION DE SUPPORTS ET DE REALISATION D’ACTIONS DE COMMUNICATION ET PRESTATIONS ASSOCIEES POUR L’AGENCE DE SANTE DE GUADELOUPE, SAINT MARTIN, SAINT BARTHELEMY",
-      "acheteur": "ARS971",
-      "pays": "FRA",
-      "publie_le": "2026-12-17",
-      "echeance": "2026-12-22",
-      "cpv": [
-        "79341000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/877634-2026"
-    },
-    {
       "numero": "877551-2026",
       "nature": "Pré-information",
       "titre": "Belgique – Services statistiques – Consolidation and development of the existing European Higher Education Sector Observatory",
@@ -961,19 +1135,6 @@
         "79416200"
       ],
       "lien": "https://ted.europa.eu/fr/notice/-/detail/867482-2026"
-    },
-    {
-      "numero": "866402-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services de publicité – ACCORD CADRE DE PRESTATIONS DE CONSEIL STRATEGIQUE ET OPERATIONNEL, D’ACHAT D’ESPACES DIGITAUX, CREATION DE SUPPORTS ET DE REALISATION D’ACTIONS DE COMMUNICATION ET PRESTATIONS ASSOCIEES POUR L’AGENCE DE SANTE DE GUADELOUPE, SAINT MARTIN, SAINT BARTHELEMY",
-      "acheteur": "ARS971",
-      "pays": "FRA",
-      "publie_le": "2026-12-14",
-      "echeance": "2026-12-22",
-      "cpv": [
-        "79341000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/866402-2026"
     },
     {
       "numero": "865405-2026",
@@ -1333,85 +1494,6 @@
         "79342311"
       ],
       "lien": "https://ted.europa.eu/fr/notice/-/detail/854046-2026"
-    },
-    {
-      "numero": "853727-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services d'études – Marché public relatif à une mission d'assistance à maîtrise d'ouvrage pour l'évolution du service public de prévention et de gestion des déchets de la Communauté de Communes du Val d'Essonne",
-      "acheteur": "Cté de Communes du Val d'Essonne",
-      "pays": "FRA",
-      "publie_le": "2026-12-08",
-      "echeance": "2027-01-11",
-      "cpv": [
-        "79311000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/853727-2026"
-    },
-    {
-      "numero": "853037-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services de conseil en gestion générale – MISSION D'ASSISTANCE GÉNÉRALE A LA GESTION DE LA SOCIÉTÉ, DE CONSEILS ET D'ACCOMPAGNEMENTS AUX PROJETS D'ÉNERGIES RENOUVELABLES",
-      "acheteur": "Syan'EnR",
-      "pays": "FRA",
-      "publie_le": "2026-12-08",
-      "echeance": "2027-01-04",
-      "cpv": [
-        "79411000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/853037-2026"
-    },
-    {
-      "numero": "851355-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services de conseil en gestion générale – REALISATION DE PRESTATIONS D’EXPERTISE, DE CONSEIL, ET D’ACCOMPAGNEMENT DU GIP SESAN ET DE SES ADHERENTS EN MATIERE DE CONTINUITE D’ACTIVITE – PAR DES EXPERTS EXPERIMENTES DU SECTEUR DE LA SANTE (SANITAIRE ET MEDICO-SOCIAL.)",
-      "acheteur": "GIP SESAN",
-      "pays": "FRA",
-      "publie_le": "2026-12-08",
-      "echeance": "2027-01-08",
-      "cpv": [
-        "79411000",
-        "80511000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/851355-2026"
-    },
-    {
-      "numero": "851015-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services d'études – Réalisation d'une étude de préfaisabilité à visée décisionnelle du Parc Agro-Industriel de Zongo (Province du Sud-Ubangi, RDC - Corridor n°6), pour le compte du projet CORAC 5-6",
-      "acheteur": "EXPERTISE FRANCE",
-      "pays": "FRA",
-      "publie_le": "2026-12-08",
-      "echeance": "2027-01-04",
-      "cpv": [
-        "79311000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/851015-2026"
-    },
-    {
-      "numero": "850818-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services d'études – Études d'aménagement d'Akula et de Mongala-Kuma (province du Sud-Ubangi, RDC) dans le cadre du projet corac 5-6 : - Lot 1 : Masterplan de la zone portuaire et étude de la zone logistique d'Akula ; - Lot 2 : Ingénierie sociale et développement urbain d'Akula, Mongala-Kuma et de son hinterland - Province du Sud-Ubangi, RDC",
-      "acheteur": "EXPERTISE FRANCE",
-      "pays": "FRA",
-      "publie_le": "2026-12-08",
-      "echeance": "2027-01-12",
-      "cpv": [
-        "79311000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/850818-2026"
-    },
-    {
-      "numero": "850698-2026",
-      "nature": "Avis de marché",
-      "titre": "Belgique – Services de publicité et de marketing – Marché public de services sous forme d’accord-cadre relatif au conseil en stratégie de communication, à la conception, à la réalisation et au déploiement de campagnes de communication et de sensibilisation",
-      "acheteur": "Commission communautaire commune à Bruxelles",
-      "pays": "BEL",
-      "publie_le": "2026-12-08",
-      "echeance": "2027-01-15",
-      "cpv": [
-        "79340000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/850698-2026"
     }
   ]
 }
