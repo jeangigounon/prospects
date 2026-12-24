@@ -1,7 +1,155 @@
 {
-  "generatedAt": "2026-12-23T11:47:42Z",
+  "generatedAt": "2026-12-24T11:54:28Z",
   "jours": 14,
   "notices": [
+    {
+      "numero": "903110-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Études de faisabilité, service de conseil, analyse – Diagnostics de la vulnérabilité aux inondations sur les communes de la Métropole du Grand Paris",
+      "acheteur": "Métropole du Grand Paris",
+      "pays": "FRA",
+      "publie_le": "2026-12-24",
+      "echeance": "2027-02-05",
+      "cpv": [
+        "71241000",
+        "71300000",
+        "79311000",
+        "79311100"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/903110-2026"
+    },
+    {
+      "numero": "902518-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services d'études – Diagnostic d'ouvrages d'art",
+      "acheteur": "Commune de Gagny",
+      "pays": "FRA",
+      "publie_le": "2026-12-24",
+      "echeance": "2027-01-27",
+      "cpv": [
+        "71356200",
+        "79311000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/902518-2026"
+    },
+    {
+      "numero": "902185-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services de réalisation d'enquêtes – Données d’enquêtes sur les achats de livres",
+      "acheteur": "Ministère de la Culture",
+      "pays": "FRA",
+      "publie_le": "2026-12-24",
+      "echeance": "2027-01-25",
+      "cpv": [
+        "79311200"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/902185-2026"
+    },
+    {
+      "numero": "902028-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services de publicité – Contrat de mandat relatif à l'achat et la gestion d'espaces publicitaires média et hors média",
+      "acheteur": "Conseil Départemental de l'Essonne",
+      "pays": "FRA",
+      "publie_le": "2026-12-24",
+      "echeance": "2027-01-25",
+      "cpv": [
+        "79341000",
+        "79341200"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/902028-2026"
+    },
+    {
+      "numero": "901751-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services d'études de marchés – Réalisation d'études de marché immobilier",
+      "acheteur": "BATIGERE HABITAT, Ile de France",
+      "pays": "FRA",
+      "publie_le": "2026-12-24",
+      "echeance": "2027-01-28",
+      "cpv": [
+        "71311200",
+        "79310000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/901751-2026"
+    },
+    {
+      "numero": "901666-2026",
+      "nature": "Avis de marché",
+      "titre": "Belgique – Services de fourniture de données – Réception, traitement et publication de données de mesures issues du crowdsourcing portant sur la qualité et les performances des réseaux mobiles sur le territoire belge",
+      "acheteur": "Institut Belge des services postaux et des télécommunications",
+      "pays": "BEL",
+      "publie_le": "2026-12-24",
+      "echeance": "2027-01-19",
+      "cpv": [
+        "72000000",
+        "72316000",
+        "72319000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/901666-2026"
+    },
+    {
+      "numero": "901379-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services de conception d'études – Prestations d'études : analyse des besoins sociaux et études thématiques dans le domaine social",
+      "acheteur": "Saint-Nazaire Agglomération, VILLE DE SAINT NAZAIRE",
+      "pays": "FRA",
+      "publie_le": "2026-12-24",
+      "echeance": "2027-02-05",
+      "cpv": [
+        "71241000",
+        "79311000",
+        "79311100"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/901379-2026"
+    },
+    {
+      "numero": "901372-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services d'études – MISSION D'ACCOMPAGNEMENT A L’ÉLABORATION D'UNE POLITIQUE MÉTROPOLITAINE DE L’HABITAT ET DU LOGEMENT PROGRAMME LOCAL DE L’HABITAT 2029-2034",
+      "acheteur": "CLERMONT AUVERGNE METROPOLE",
+      "pays": "FRA",
+      "publie_le": "2026-12-24",
+      "echeance": "2027-02-02",
+      "cpv": [
+        "79311000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/901372-2026"
+    },
+    {
+      "numero": "900631-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services de promotion – Actions de prévention et de gestion de proximité des biodéchets",
+      "acheteur": "GRENOBLE ALPES METROPOLE",
+      "pays": "FRA",
+      "publie_le": "2026-12-24",
+      "echeance": "2027-01-26",
+      "cpv": [
+        "77120000",
+        "79342200"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/900631-2026"
+    },
+    {
+      "numero": "899543-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services de publicité et de marketing – STRATEGIE ET APPUI À LA COMMUNICATION DE L'OFFICE DE TOURISME CAP D'AGDE MEDITERRANEE",
+      "acheteur": "Office de Tourisme Cap d'Agde Méditerranée",
+      "pays": "FRA",
+      "publie_le": "2026-12-24",
+      "echeance": "2027-02-05",
+      "cpv": [
+        "79340000",
+        "79341100",
+        "79341400",
+        "79415200",
+        "79822500",
+        "79930000",
+        "79980000",
+        "92111200"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/899543-2026"
+    },
     {
       "numero": "899336-2026",
       "nature": "Avis de marché",
@@ -1375,125 +1523,6 @@
         "79311000"
       ],
       "lien": "https://ted.europa.eu/fr/notice/-/detail/857569-2026"
-    },
-    {
-      "numero": "857136-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services d'études – Réalisation d'enquêtes de satisfaction des locataires du parc social de SA HLM du groupe Habitat en Région",
-      "acheteur": "ALTEAL",
-      "pays": "FRA",
-      "publie_le": "2026-12-09",
-      "echeance": "2027-01-19",
-      "cpv": [
-        "79311000",
-        "79311200",
-        "79311210",
-        "79311300"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/857136-2026"
-    },
-    {
-      "numero": "856063-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services d'études – Mission d'études topographique et de détection des réseaux entérrés en vue de la création du réseau de chaleur sur la commune de Millau",
-      "acheteur": "DALKIA (31)",
-      "pays": "FRA",
-      "publie_le": "2026-12-09",
-      "echeance": "",
-      "cpv": [
-        "71351810",
-        "71354100",
-        "79311000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/856063-2026"
-    },
-    {
-      "numero": "855363-2026",
-      "nature": "Avis de marché",
-      "titre": "Belgique – Services d'études de marchés – Evaluatie van Europese aardappelen promotiecampagne 2027-2029",
-      "acheteur": "VZW Vlaams Centrum voor Agro- en Visserijmarketing",
-      "pays": "BEL",
-      "publie_le": "2026-12-09",
-      "echeance": "2027-01-13",
-      "cpv": [
-        "79310000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/855363-2026"
-    },
-    {
-      "numero": "854676-2026",
-      "nature": "Avis de marché",
-      "titre": "Belgique – Services de conseil en gestion générale – Services sous forme d’accord-cadre pour la promotion de la gouvernance des corridors dans une approche territoriale intégrée",
-      "acheteur": "Enabel",
-      "pays": "BEL",
-      "publie_le": "2026-12-09",
-      "echeance": "2027-01-19",
-      "cpv": [
-        "79411000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/854676-2026"
-    },
-    {
-      "numero": "854287-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services de conseil en ingénierie de l'environnement – Porter à connaissance des bassins versants de la Région Grand Est : partager le diagnostic et les enjeux sur l'eau pour favoriser l'adaptation au changement climatique, l'atteinte du bon état et l'émergence de gouvernances locales de l'eau - LIFE24-IPC-FR-LIFE ADAPT EST - Projet n°101202970.",
-      "acheteur": "Agence de l'eau Rhin-Meuse",
-      "pays": "FRA",
-      "publie_le": "2026-12-09",
-      "echeance": "2027-01-18",
-      "cpv": [
-        "71313000",
-        "72316000",
-        "79310000",
-        "79311000",
-        "79553000",
-        "79822500",
-        "90713000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/854287-2026"
-    },
-    {
-      "numero": "854256-2026",
-      "nature": "Avis de marché",
-      "titre": "Belgique – Services de conseil en développement des entreprises – Mobilisation d’expertise en soutien à l’écosystème entrepreneurial",
-      "acheteur": "Enabel",
-      "pays": "BEL",
-      "publie_le": "2026-12-09",
-      "echeance": "2026-12-15",
-      "cpv": [
-        "79411100"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/854256-2026"
-    },
-    {
-      "numero": "854072-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services d'études – Réalisation de prestations de contrôle qualité des matières premières, de l'environnement et des médicaments de thérapie innovante (MTI) de thérapie cellulaire et génique, à usage préclinique et clinique, produits par l'EFS (hors DOM)",
-      "acheteur": "EFS CPDL",
-      "pays": "FRA",
-      "publie_le": "2026-12-09",
-      "echeance": "2027-01-19",
-      "cpv": [
-        "71600000",
-        "79311000",
-        "85148000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/854072-2026"
-    },
-    {
-      "numero": "854046-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services de réalisation d'enquêtes – Mesure de qualité de service dans les parcs publics de stationnement et sur le stationnement payant sur voirie",
-      "acheteur": "Orléans Métropole, VIlle d'Orléans",
-      "pays": "FRA",
-      "publie_le": "2026-12-09",
-      "echeance": "2027-01-29",
-      "cpv": [
-        "79311200",
-        "79311300",
-        "79342311"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/854046-2026"
     }
   ]
 }
