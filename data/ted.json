@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T11:54:28Z",
+  "generatedAt": "2026-12-25T11:45:28Z",
   "jours": 14,
   "notices": [
     {
@@ -1448,81 +1448,6 @@
         "79340000"
       ],
       "lien": "https://ted.europa.eu/fr/notice/-/detail/861455-2026"
-    },
-    {
-      "numero": "860330-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services de réalisation d'enquêtes – Accords-cadres à bons de commande de prestations de services relatifs à la réalisation d'une enquête de satisfaction annuelle sur la qualité de service et la réalisation d'appels de courtoisie auprès des nouveaux clients locataires de PARTENORD HABITAT et PARTIMMO - Relance du lot n°2 suite à déclaration sans suite (n°26190)",
-      "acheteur": "Partenord Le groupe",
-      "pays": "FRA",
-      "publie_le": "2026-12-10",
-      "echeance": "2026-12-17",
-      "cpv": [
-        "79311200",
-        "79311210"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/860330-2026"
-    },
-    {
-      "numero": "859403-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services de conseil en relations publiques – Prestations de conseil et d’assistance en matière d’actions et de campagnes de communication à destination des usagers, en matière de relations extérieures, relations publiques, d’information interne et marque employeur, de conseils en matière de média planning et d’achats d’espaces publicitaire.",
-      "acheteur": "ACOSS ETABLISSEMENT PUBLIC",
-      "pays": "FRA",
-      "publie_le": "2026-12-10",
-      "echeance": "2027-01-11",
-      "cpv": [
-        "79340000",
-        "79341100",
-        "79341200",
-        "79416000",
-        "79416200"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/859403-2026"
-    },
-    {
-      "numero": "858641-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services d'études – Opération n°340 - NPNRU Grand Saint-Barthélemy / Grand Malpassé - Prestations intellectuelles pour l'aménagement des espaces publics de la zone Sud de la Cité SNCF à Marseille (13014)",
-      "acheteur": "SOLEAM",
-      "pays": "FRA",
-      "publie_le": "2026-12-10",
-      "echeance": "2027-01-15",
-      "cpv": [
-        "45111250",
-        "71300000",
-        "71317000",
-        "71351810",
-        "71356100",
-        "79311000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/858641-2026"
-    },
-    {
-      "numero": "857928-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services d'études – ELABORATION D'UN SCHEMA DIRECTEUR DE GESTION DES EAUX PLUVIALES, D'UN ZONAGE EAU PLUVIALE ET MISE A JOUR DU ZONAGE D'ASSAINISSEMENT",
-      "acheteur": "Communauté d'Agglomération Hénin Carvin",
-      "pays": "FRA",
-      "publie_le": "2026-12-10",
-      "echeance": "2027-01-15",
-      "cpv": [
-        "79311000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/857928-2026"
-    },
-    {
-      "numero": "857569-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services d'études – Mission de maîtrise d'œuvre pour la conception, la fabrication et l'installation de 9 postes de secours dédiés à la sécurité des zones de baignade",
-      "acheteur": "Communauté d'Agglomération Royan Atlantique",
-      "pays": "FRA",
-      "publie_le": "2026-12-10",
-      "echeance": "2027-01-04",
-      "cpv": [
-        "79311000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/857569-2026"
     }
   ]
 }
