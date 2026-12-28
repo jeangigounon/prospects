@@ -1,7 +1,119 @@
 {
-  "generatedAt": "2026-12-26T11:14:39Z",
+  "generatedAt": "2026-12-28T13:38:46Z",
   "jours": 14,
   "notices": [
+    {
+      "numero": "904800-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services de conseils en publicité – Accompagnement stratégique, conception et réalisation de supports de communication sur les politiques publiques liées à la mobilité",
+      "acheteur": "Métropole de Lyon",
+      "pays": "FRA",
+      "publie_le": "2026-12-28",
+      "echeance": "",
+      "cpv": [
+        "79341100"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/904800-2026"
+    },
+    {
+      "numero": "904780-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services de gestion publicitaire – Mise à disposition, installation, entretien, maintenance et exploitation des mobiliers urbains publicitaires et non publicitaires",
+      "acheteur": "Commune de Villers-Cotterêts",
+      "pays": "FRA",
+      "publie_le": "2026-12-28",
+      "echeance": "",
+      "cpv": [
+        "34928400",
+        "79341200"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/904780-2026"
+    },
+    {
+      "numero": "904719-2026",
+      "nature": "Avis de marché",
+      "titre": "Luxembourg – Services de recherche – ESPON Mapping Priority Sectors to enhance cross-border economic cooperation (MaPS)",
+      "acheteur": "ESPON EGTC",
+      "pays": "LUX",
+      "publie_le": "2026-12-28",
+      "echeance": "2027-02-12",
+      "cpv": [
+        "73110000",
+        "79311400",
+        "79315000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/904719-2026"
+    },
+    {
+      "numero": "904507-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services de conseils en publicité – Stratégie, conseils, conception, réalisation et mise en œuvre d'un plan de communication collective en faveur de la bijouterie-joaillerie, des arts de la table et de l'horlogerie",
+      "acheteur": "FRANCÉCLAT",
+      "pays": "FRA",
+      "publie_le": "2026-12-28",
+      "echeance": "",
+      "cpv": [
+        "79340000",
+        "79341100"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/904507-2026"
+    },
+    {
+      "numero": "903877-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services d'études – REALISATION DU PLAN INTERCOMMUNAL DE MISE EN ACCESSIBILITE DE LA VOIRIE ET DES AMENAGEMENTS DES ESPACES PUBLICS",
+      "acheteur": "LE HAVRE SEINE METROPOLE",
+      "pays": "FRA",
+      "publie_le": "2026-12-28",
+      "echeance": "2027-01-28",
+      "cpv": [
+        "79311000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/903877-2026"
+    },
+    {
+      "numero": "903857-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Études techniques – Élaboration du schéma directeur d'assainissement collectif du système de la STEP de Thionville et d'Illange",
+      "acheteur": "Thionville Fensch Agglomération",
+      "pays": "FRA",
+      "publie_le": "2026-12-28",
+      "echeance": "2027-02-01",
+      "cpv": [
+        "71335000",
+        "79311000",
+        "90492000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/903857-2026"
+    },
+    {
+      "numero": "903701-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services de publicité et de marketing – Campagne « d’aller-vers »",
+      "acheteur": "ANAH",
+      "pays": "FRA",
+      "publie_le": "2026-12-28",
+      "echeance": "2027-01-25",
+      "cpv": [
+        "79340000",
+        "79341400"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/903701-2026"
+    },
+    {
+      "numero": "903489-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services d'études – MISSIONS D'ASSISTANCE A MAITRISE D'OUVRAGE POUR LA REALISATION D'ETUDES HYDRAULIQUES GEOMETRIQUES PAYSAGERES ET DE DOSSIERS REGLEMENTAIRES PAYSAGERS",
+      "acheteur": "CONSEIL DEPARTEMENTAL DES PYRENEES-ORIENTALES",
+      "pays": "FRA",
+      "publie_le": "2026-12-28",
+      "echeance": "2027-03-01",
+      "cpv": [
+        "71241000",
+        "79311000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/903489-2026"
+    },
     {
       "numero": "903110-2026",
       "nature": "Avis de marché",
