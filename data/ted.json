@@ -1,7 +1,62 @@
 {
-  "generatedAt": "2026-12-30T12:12:44Z",
+  "generatedAt": "2026-12-31T12:41:04Z",
   "jours": 14,
   "notices": [
+    {
+      "numero": "912987-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Études de faisabilité, service de conseil, analyse – Mission d'assistance à la maîtrise d'ouvrage pour assurer le management de projets et l'organisation, le pilotage et la coordination interchantiers (OPCIC) pour les projets complexes d'aménagement, d'espaces publics et d'infrastructure",
+      "acheteur": "GRANDLYON Métropole",
+      "pays": "FRA",
+      "publie_le": "2026-12-31",
+      "echeance": "2027-02-12",
+      "cpv": [
+        "71241000",
+        "71311000",
+        "71335000",
+        "79311000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/912987-2026"
+    },
+    {
+      "numero": "912111-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services d'études – mission d'assistance à maitrise d'ouvrage pour l'élaboration du schéma directeur immobilier et énergétique de la commune de saint-denis",
+      "acheteur": "Commune de Saint-Denis",
+      "pays": "FRA",
+      "publie_le": "2026-12-31",
+      "echeance": "2027-02-02",
+      "cpv": [
+        "79311000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/912111-2026"
+    },
+    {
+      "numero": "911959-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services de recherche sociale – Étude LUDOPATHO – Régulation de l’offre de jeux d’argent en ligne et stratégies d’influence des opérateurs en Europe",
+      "acheteur": "Groupement d’intérêt public Observatoire français des drogues et des tendances addictives – GIP OFDT",
+      "pays": "FRA",
+      "publie_le": "2026-12-31",
+      "echeance": "2027-01-22",
+      "cpv": [
+        "79315000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/911959-2026"
+    },
+    {
+      "numero": "910997-2026",
+      "nature": "Avis de marché",
+      "titre": "France – Services de publicité et de marketing – INFORMATION AND COMMUNICATION PROGRAMME TO PROMOTE EUROPEAN CHEESE IN JAPAN, SOUTH KOREA AND P.R. CHINA 2028-2030",
+      "acheteur": "Centre National Interprofessionnel de l'Economie Laitière (CNIEL)",
+      "pays": "FRA",
+      "publie_le": "2026-12-31",
+      "echeance": "2027-02-16",
+      "cpv": [
+        "79340000"
+      ],
+      "lien": "https://ted.europa.eu/fr/notice/-/detail/910997-2026"
+    },
     {
       "numero": "907937-2026",
       "nature": "Avis de marché",
@@ -44,19 +99,6 @@
         "79822500"
       ],
       "lien": "https://ted.europa.eu/fr/notice/-/detail/905800-2026"
-    },
-    {
-      "numero": "905023-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services d'études – Maitrise d'oeuvre pour la réhabilitation de la halle des deux rives-.",
-      "acheteur": "Troyes Champagne Metropole",
-      "pays": "FRA",
-      "publie_le": "2026-12-29",
-      "echeance": "2026-12-30",
-      "cpv": [
-        "79311000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/905023-2026"
     },
     {
       "numero": "904800-2026",
@@ -1266,66 +1308,6 @@
         "79315000"
       ],
       "lien": "https://ted.europa.eu/fr/notice/-/detail/875006-2026"
-    },
-    {
-      "numero": "874240-2026",
-      "nature": "Avis de marché",
-      "titre": "Belgique – Services de conseil en développement des entreprises – Mobilisation d’expertise en soutien à l’écosystème entrepreneurial",
-      "acheteur": "Enabel",
-      "pays": "BEL",
-      "publie_le": "2026-12-16",
-      "echeance": "2027-01-12",
-      "cpv": [
-        "79411100"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/874240-2026"
-    },
-    {
-      "numero": "873480-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services de publicité et de marketing – MARKETING SERVICES UNITED KINGDOM 2027-2029",
-      "acheteur": "CIVB",
-      "pays": "FRA",
-      "publie_le": "2026-12-16",
-      "echeance": "2027-01-28",
-      "cpv": [
-        "79340000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/873480-2026"
-    },
-    {
-      "numero": "871895-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services de publicité et de marketing – Marché de communication pour le recrutement de l’armée de l’Air et de l’Espace pour la période 2027-2031",
-      "acheteur": "SGA / SDPAMG",
-      "pays": "FRA",
-      "publie_le": "2026-12-16",
-      "echeance": "",
-      "cpv": [
-        "72260000",
-        "72413000",
-        "79340000",
-        "79341000",
-        "79342000",
-        "79416000",
-        "92111200"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/871895-2026"
-    },
-    {
-      "numero": "870809-2026",
-      "nature": "Avis de marché",
-      "titre": "France – Services d'organisation d'événements – Prestation d'assistance à maitrise d'ouvrage dans le cadre de l'organisation des Assises européennes 2028 de la Restauration Militaire",
-      "acheteur": "ECONOMAT DES ARMEES",
-      "pays": "FRA",
-      "publie_le": "2026-12-16",
-      "echeance": "2027-01-14",
-      "cpv": [
-        "79411000",
-        "79950000",
-        "79952000"
-      ],
-      "lien": "https://ted.europa.eu/fr/notice/-/detail/870809-2026"
     }
   ]
 }
